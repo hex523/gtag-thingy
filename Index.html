@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VR Gorilla Tag Essay</title>
+
+<!-- Favicon: VR headset -->
+<link rel="icon" href="https://static.vecteezy.com/system/resources/previews/072/691/519/non_2x/virtual-reality-headset-glyph-gradient-two-tone-circle-vector.jpg" type="image/jpeg">
+
+<style>
+html, body {
+    margin: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow: hidden; /* Scroll will be inside content */
+}
+
+/* Rainbow animated background */
+body {
+    background: linear-gradient(270deg, red, orange, yellow, green, cyan, blue, violet);
+    background-size: 1400% 1400%;
+    animation: rainbowBG 15s ease infinite;
+}
+
+@keyframes rainbowBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Rainbow floating particles */
+.particle {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: float 10s linear infinite, rainbowShift 3s linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(100vh) scale(0.5); }
+    to { transform: translateY(-10vh) scale(1); }
+}
+
+@keyframes rainbowShift {
+    0% { background: red; }
+    16% { background: orange; }
+    32% { background: yellow; }
+    48% { background: green; }
+    64% { background: cyan; }
+    80% { background: blue; }
+    100% { background: violet; }
+}
+
+/* Login */
+#login {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Scrollable content */
+#content {
+    display: none;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 30px;
+    background: rgba(0,0,0,0.75);
+    border-radius: 20px;
+    box-shadow: 0 0 25px white;
+    height: 80vh;        
+    overflow-y: auto;    
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Input */
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px white, 0 0 60px white;
+}
+
+/* Title glow */
+h1 {
+    text-shadow: 0 0 10px white, 0 0 20px white;
+}
+
+/* Images */
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 0 20px white;
+}
+
+/* Paragraph styling */
+p, ul {
+    font-size: 16px;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Particles -->
+<script>
+for(let i = 0; i < 50; i++) {
+    let p = document.createElement("div");
+    p.className = "particle";
+    p.style.left = Math.random() * 100 + "vw";
+    p.style.animationDuration = (5 + Math.random() * 10) + "s";
+    document.body.appendChild(p);
+}
+</script>
+
+<!-- Sound -->
+<audio id="enterSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_115b9bfa6d.mp3"></audio>
+
+<!-- Login -->
+<div id="login">
+    <h2>🔒 Enter Password</h2>
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="checkPassword()">Enter</button>
+</div>
+
+<!-- Scrollable Content -->
+<div id="content">
+    <h1>🦍 VR Gorilla Tag Essay</h1>
+
+    <img src="https://images.unsplash.com/photo-1595433562696-6b1b2b4b8a0f">
+
+    <p>
+    Virtual reality is super cool, and one of the best headsets for it right now is the Meta Quest 3. It lets you play games without wires, so you can move around your room and feel like you are really inside the game. The graphics look better than older headsets, and everything feels smoother and more real.
+    </p>
+
+    <p>
+    One of the most popular games on it is Gorilla Tag. This game is really different because you don’t use buttons to walk or run. You use your arms like a gorilla. You push off the ground and walls to move around. At first it feels hard, but then it becomes really fun and you can go super fast.
+    </p>
+
+    <p>
+    In <em>Gorilla Tag</em>, you play tag with other people. One player is “it” and has to chase everyone else. The other players try to run away by climbing trees, jumping off walls, and doing crazy moves. Sometimes it gets really intense because everyone is moving super fast and trying not to get tagged.
+    </p>
+
+    <p>
+    The game is also like exercise. A lot of people get sweaty after playing because you are always moving your arms. It’s like working out but way more fun. Some people even play every day to get better.
+    </p>
+
+    <p>
+    There are also really good players who join teams and play competitively. One team is called Another Axiom (the creators of the game), and people can earn a special creator badge if they are important in the community. Some players like Scroozy VR, Hexlol232, Squirrel VR, and Sbacloudy are trying really hard to get that Another Axiom creator badge. They make content, play a lot, and try to help the community so they can be noticed.
+    </p>
+
+    <p>
+    There is also something called Ghost Reactor in <em>Gorilla Tag</em>. Ghost Reactor is part of the spooky side of the game where people talk about “ghosts” in servers. These are not real ghosts, but players or myths that act creepy, like moving in weird ways or appearing suddenly. Ghost Reactor is one of the names people talk about in the community, and it makes the game more mysterious and exciting, especially for players who like scary stuff.
+    </p>
+
+    <p>Here are some fun facts:</p>
+    <ul>
+        <li><em>Gorilla Tag</em> was made by one person.</li>
+        <li>You use your real arms, so it can make you really tired.</li>
+        <li>Some players are so fast they look like they are flying.</li>
+        <li>People practice a lot to get better, like it’s a real sport.</li>
+        <li>Players like Scroozy VR and others are trying to earn special badges.</li>
+        <li>Ghost stories like Ghost Reactor make the game more fun and spooky.</li>
+    </ul>
+
+    <p>
+    The Meta Quest 3 makes everything better because it tracks your arms really well. That means when you move in real life, your character moves the same way in the game. This helps you get better and makes the game more fun.
+    </p>
+
+    <p>
+    In the end, VR is awesome, and <em>Gorilla Tag</em> is a super fun game where you can move, play, and hang out with other people. With cool players, spooky stories like Ghost Reactor, and new technology, it feels like games are becoming more real every day.
+    </p>
+</div>
+
+<script>
+function checkPassword() {
+    var password = document.getElementById("password").value;
+    if(password === "gorilla123") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("content").style.display = "block";
+        document.getElementById("enterSound").play();
+    } else {
+        alert("❌ Wrong password!");
+    }
+}
+</script>
+
+</body>
+</html>
